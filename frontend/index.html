@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QuickBite | Food Delivered Beautifully</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">Q</span>
+            <span>Quick<span class="logo-highlight">Bite</span></span>
+        </div>
+
+        <div class="location">
+            <span>Delivering to</span>
+            <strong id="delivery-location">Your Location ▼</strong>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#restaurants">Restaurants</a>
+            <a href="#categories">Categories</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <button class="cart-button" id="cart-button">
+                🛒 Cart <span id="cart-count">0</span>
+            </button>
+
+            <button class="login-button" id="login-button">
+                Customer Login
+            </button>
+
+            <button class="login-button" id="profile-button" style="display: none;">
+                My Profile
+            </button>
+
+            <button class="login-button" id="restaurant-login-button">
+                Restaurant Partner
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="hero-tag">YOUR FAVOURITE FOOD, JUST A CLICK AWAY</span>
+
+                <h1>
+                    Good food.<br>
+                    Great mood.<br>
+                    <span>QuickBite.</span>
+                </h1>
+
+                <p>
+                    Discover amazing restaurants, explore delicious meals
+                    and get your favourites delivered to your doorstep.
+                </p>
+
+                <div class="hero-search">
+                    <input
+                        type="text"
+                        id="search-input"
+                        placeholder="Search for food or restaurants..."
+                    >
+
+                    <button id="search-button">Search</button>
+                </div>
+
+                <div class="hero-note">
+                    ✦ Discover. Order. Enjoy.
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900"
+                    alt="Delicious gourmet burger"
+                >
+            </div>
+
+        </section>
+
+
+        <!-- Food Categories -->
+        <section class="categories-section" id="categories">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">EXPLORE YOUR CRAVINGS</span>
+                    <h2>What are you craving?</h2>
+                </div>
+            </div>
+
+            <div class="category-list">
+
+                <button class="category-card active" data-category="All">
+                    <span>🍽️</span>
+                    <strong>All</strong>
+                </button>
+
+                <button class="category-card" data-category="Pizza">
+                    <span>🍕</span>
+                    <strong>Pizza</strong>
+                </button>
+
+                <button class="category-card" data-category="Burgers">
+                    <span>🍔</span>
+                    <strong>Burgers</strong>
+                </button>
+
+                <button class="category-card" data-category="Indian">
+                    <span>🍛</span>
+                    <strong>Indian</strong>
+                </button>
+
+                <button class="category-card" data-category="Chinese">
+                    <span>🥡</span>
+                    <strong>Chinese</strong>
+                </button>
+
+                <button class="category-card" data-category="Desserts">
+                    <span>🍰</span>
+                    <strong>Desserts</strong>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Restaurants Section -->
+        <section class="restaurants-section" id="restaurants">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">HANDPICKED FOR YOU</span>
+                    <h2>Popular restaurants</h2>
+                    <p>Explore places serving your favourite dishes.</p>
+                </div>
+
+                <a href="#restaurants" class="view-all">View all →</a>
+
+            </div>
+
+
+            <div class="restaurant-grid" id="restaurant-grid">
+
+
+            </div>
+
+            <p id="no-results" hidden>No matching restaurants found.</p>
+
+        </section>
+
+
+        <!-- Promotional Section -->
+        <section class="promo-section">
+
+            <div class="promo-content">
+
+                <span class="section-label">A LITTLE SOMETHING EXTRA</span>
+
+                <h2>Good food deserves<br>great moments.</h2>
+
+                <p>
+                    Explore new flavours, discover local favourites
+                    and make every meal memorable.
+                </p>
+
+                <a href="#restaurants" class="promo-button">
+                    Explore restaurants →
+                </a>
+
+            </div>
+
+            <div class="promo-decoration">
+                <span>🥗</span>
+                <span>🍜</span>
+                <span>🍕</span>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-brand">
+            <h2>Quick<span>Bite.</span></h2>
+            <p>Good food. Beautifully delivered.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#restaurants">Restaurants</a>
+            <a href="#categories">Categories</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 QuickBite. All rights reserved.
+        </p>
+
+    </footer>
+
+<!-- Restaurant Menu Modal -->
+<div id="menu-modal" class="menu-modal">
+    <div class="menu-modal-content">
+
+        <div class="menu-modal-header">
+            <div>
+                <p class="eyebrow">QUICKBITE MENU</p>
+                <h2 id="menu-restaurant-name">Restaurant Name</h2>
+                <p id="menu-restaurant-description"></p>
+            </div>
+
+            <button id="close-menu" class="close-menu">&times;</button>
+        </div>
+
+        <div id="food-menu-grid" class="food-menu-grid">
+            <!-- Food items will be displayed here using JavaScript -->
+        </div>
+
+    </div>
+</div>
+
+<!-- SHOPPING CART MODAL -->
+<div id="cart-modal" class="menu-modal">
+
+    <div class="menu-modal-content">
+
+        <div class="menu-modal-header">
+            <div>
+                <p class="eyebrow">YOUR ORDER</p>
+                <h2>Your Shopping Cart</h2>
+                <p>Review your delicious choices</p>
+            </div>
+
+            <button id="close-cart" class="close-menu">&times;</button>
+        </div>
+
+        <div id="cart-items">
+            <!-- Cart items will appear here -->
+        </div>
+
+        <div class="cart-summary">
+            <h3>Total Amount: ₹<span id="cart-total">0</span></h3>
+
+            <button id="checkout-button">
+                Proceed to Checkout
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<!-- CUSTOMER LOGIN MODAL -->
+<div id="login-modal" class="menu-modal">
+    <div class="menu-modal-content">
+        <div class="login-modal-header">
+            <h2>Welcome to QuickBite!</h2>
+            <button id="close-login" class="close-menu">&times;</button>
+        </div>
+
+        <form id="login-form">
+            <input type="email" id="login-email"
+                   placeholder="Email address" required>
+
+            <input type="password" id="login-password"
+                   placeholder="Password" required>
+
+            <button type="submit">Login</button>
+        </form>
+        <p class="register-link">
+            New to QuickBite?
+            <a href="#" id="show-register">Create Account</a>
+        </p>
+    </div>
+</div>
+
+<!-- CUSTOMER REGISTRATION MODAL -->
+<div id="register-modal" class="menu-modal">
+    <div class="register-modal-content">
+        <div class="menu-modal-header">
+            <h2>Create Your Account</h2>
+            <button id="close-register" class="close-menu">&times;</button>
+        </div>
+
+        <form id="register-form">
+            <input type="text" id="register-name"
+                   placeholder="Full Name" required>
+
+            <input type="email" id="register-email"
+                   placeholder="Email Address" required>
+
+            <input type="tel" id="register-phone"
+                   placeholder="Phone Number" required>
+
+            <input type="password" id="register-password"
+                   placeholder="Password" required>
+
+            <input type="text" id="register-address"
+                   placeholder="Delivery Address" required>
+
+            <button type="submit">Create Account</button>
+        </form>
+    </div>
+</div>
+
+
+<!-- Customer Profile Modal -->
+<div class="modal" id="profile-modal">
+    <div class="modal-content">
+
+        <span class="close-modal" id="close-profile">&times;</span>
+
+        <h2>My Profile</h2>
+
+        <div id="profile-details">
+            <p><strong>Name:</strong> <span id="profile-name"></span></p>
+            <p><strong>Email:</strong> <span id="profile-email"></span></p>
+            <p><strong>Phone:</strong> <span id="profile-phone"></span></p>
+        </div>
+
+        <button id="edit-profile-button">Edit Profile</button>
+
+        <div id="edit-profile-form" style="display:none;">
+            <h3>Edit Personal Details</h3>
+
+            <input type="text" id="edit-name" placeholder="Full Name">
+            <input type="email" id="edit-email" placeholder="Email">
+            <input type="tel" id="edit-phone" placeholder="Phone">
+
+            <button id="save-profile-button">Save Changes</button>
+            <button id="cancel-profile-edit">Cancel</button>
+        </div>
+
+        <hr>
+
+        <h3>Saved Addresses</h3>
+        <div id="saved-addresses"></div>
+
+        <button id="add-address-button">+ Add New Address</button>
+
+        <div id="address-form" style="display:none;">
+            <h3 id="address-form-title">Add New Address</h3>
+
+            <input type="text" id="address-label" placeholder="Label (Home / Office)">
+            <input type="text" id="recipient-name" placeholder="Recipient Name">
+            <input type="tel" id="recipient-phone" placeholder="Phone Number">
+            <textarea id="delivery-address" placeholder="Full Delivery Address"></textarea>
+
+            <label>
+                <input type="checkbox" id="default-address">
+                Set as default address
+            </label>
+
+            <button id="save-address-button">Save Address</button>
+            <button id="cancel-address-button">Cancel</button>
+        </div>
+
+        <hr>
+
+        <button id="logout-button">Logout</button>
+
+    </div>
+</div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

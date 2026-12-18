@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBite | Restaurant Dashboard</title>
+    <link rel="stylesheet" href="restaurant-dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+            <h2>QuickBite<span>.</span></h2>
+
+            <nav>
+                <a href="#" class="active">Overview</a>
+                <a href="#menu-section">Manage Menu</a>
+                <a href="#orders-section">Manage Orders</a>
+                <a href="#add-food-section">Add Food</a>
+            </nav>
+
+            <button id="logout-btn">Logout</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header>
+                <div>
+                    <h1>Restaurant Dashboard</h1>
+                    <p>Manage your restaurant and food menu.</p>
+                </div>
+                <h3 id="restaurant-name">Loading...</h3>
+            </header>
+
+            <section class="stats">
+                <div class="stat-card">
+                    <h3>Total Food Items</h3>
+                    <p id="total-food">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Available Items</h3>
+                    <p id="available-food">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Unavailable Items</h3>
+                    <p id="unavailable-food">0</p>
+                </div>
+            </section>
+
+            <section id="menu-section">
+                <h2>Manage Menu</h2>
+                <div id="food-list">
+                    Loading menu...
+                </div>
+            </section>
+
+            <section id="orders-section">
+                <h2>Manage Orders</h2>
+                <div id="orders-list">
+                    Loading orders...
+                </div>
+            </section>
+
+            <section id="edit-food-section" style="display: none;">
+                <h2>Edit Food Item</h2>
+
+                <form id="edit-food-form">
+                    <input type="hidden" id="edit-food-id">
+
+                    <input type="text" id="edit-food-name"
+                        placeholder="Food name" required>
+
+                    <textarea id="edit-food-description"
+                        placeholder="Description"></textarea>
+
+                    <input type="number" id="edit-food-price"
+                        placeholder="Price" min="1" required>
+
+                    <input type="text" id="edit-food-category"
+                        placeholder="Category" required>
+
+                    <input type="text" id="edit-food-image"
+                        placeholder="Image URL">
+
+                    <button type="submit">Save Changes</button>
+                    <button type="button" id="cancel-edit">Cancel</button>
+                </form>
+            </section>
+
+            <section id="add-food-section">
+                <h2>Add New Food Item</h2>
+
+                <form id="food-form">
+                    <input type="text" id="food-name"
+                        placeholder="Food name" required>
+
+                    <textarea id="food-description"
+                        placeholder="Food description" required></textarea>
+
+                    <input type="number" id="food-price"
+                        placeholder="Price" min="1" step="0.01" required>
+
+                    <input type="text" id="food-category"
+                        placeholder="Category" required>
+
+                    <input type="url" id="food-image"
+                        placeholder="Image URL">
+
+                    <button type="submit">Add Food Item</button>
+                </form>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="restaurant-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #101a2c;
+    color: #eaf3ff;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    background: #192a42;
+    padding: 40px;
+    border-radius: 16px;
+}
+
+.login-card h1 {
+    color: #8bd3ff;
+    margin-bottom: 30px;
+}
+
+.login-card h1 span {
+    color: #f1d8b5;
+}
+
+.login-card h2 {
+    margin-bottom: 10px;
+}
+
+.login-card p {
+    color: #b5c9df;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+input {
+    padding: 14px;
+    border: 1px solid #405674;
+    border-radius: 8px;
+    background: #101a2c;
+    color: white;
+}
+
+button {
+    padding: 14px;
+    background: #70c8f5;
+    color: #091426;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #8bd3ff;
+}
+
+#login-message {
+    margin-top: 20px;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 48px;
+    box-sizing: border-box;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 5px;
+    color: #555;
+}
+
+.toggle-password:hover {
+    opacity: 0.7;
+}
+
+.forgot-password {
+    text-align: right;
+    margin: 8px 0 16px;
+}
+
+.forgot-password a {
+    text-decoration: none;
+    font-size: 13px;
+}

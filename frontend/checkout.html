@@ -1,0 +1,95 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBite | Checkout</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Quick<span>Bite.</span></a>
+        <h3>Secure Checkout</h3>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <main class="checkout-container">
+
+        <section class="checkout-details">
+
+            <h1>Complete Your Order</h1>
+            <p class="checkout-subtitle">Just a few details before your food arrives.</p>
+
+            <form id="checkout-form">
+
+                
+<div class="checkout-section">
+    <h2>Delivery Information</h2>
+
+    <label for="saved-address-select">Choose a Saved Address</label>
+    <select id="saved-address-select">
+        <option value="">Enter a New Address</option>
+    </select>
+
+    <p id="saved-address-message"></p>
+
+    <label for="customer-name">Recipient Name</label>
+    <input type="text" id="customer-name" required
+           placeholder="Enter recipient's name">
+
+    <label for="customer-phone">Phone Number</label>
+    <input type="tel" id="customer-phone" required
+           pattern="[0-9]{10}" maxlength="10"
+           placeholder="10-digit mobile number">
+
+    <label for="customer-address">Delivery Address</label>
+    <textarea id="customer-address" required
+              placeholder="Enter your complete delivery address"></textarea>
+</div>
+
+
+                <div class="checkout-section">
+                    <h2>Payment Method</h2>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment-method"
+                               value="Cash on Delivery" required>
+                        Cash on Delivery
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment-method"
+                               value="Online Payment">
+                        Online Payment
+                    </label>
+                </div>
+
+                <button type="submit" id="place-order-button">
+                    Place Order
+                </button>
+
+            </form>
+
+        </section>
+
+        <aside class="checkout-summary">
+            <h2>Your Order Summary</h2>
+
+            <div id="checkout-items">
+                <!-- Order items will appear here -->
+            </div>
+
+            <div class="checkout-total">
+                Total: ₹<span id="checkout-total">0</span>
+            </div>
+        </aside>
+
+    </main>
+    <script src="checkout.js"></script>
+
+</body>
+</html>

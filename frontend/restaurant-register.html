@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBite | Restaurant Registration</title>
+    <link rel="stylesheet" href="restaurant-login.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-card">
+            <h1>QuickBite<span>.</span></h1>
+            <h2>Register Your Restaurant</h2>
+            <p>Join QuickBite as a restaurant partner.</p>
+
+            <form id="restaurant-register-form">
+
+                <input type="text" id="restaurantName"
+                    placeholder="Restaurant name" required>
+
+                <input type="text" id="description"
+                    placeholder="Restaurant description" required>
+
+                <input type="text" id="address"
+                    placeholder="Restaurant address" required>
+
+                <input type="text" id="cuisineType"
+                    placeholder="Cuisine type (e.g. Indian)" required>
+
+                <input type="tel" id="phone"
+                    placeholder="Phone number" required>
+
+                <input type="email" id="email"
+                    placeholder="Email address" required>
+
+                <input type="password" id="password"
+                    placeholder="Create password" required>
+
+                <button type="submit">Register Restaurant</button>
+            </form>
+
+            <p id="register-message"></p>
+
+            <p>
+                Already registered?
+                <a href="restaurant-login.html">Login here</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="restaurant-register.js"></script>
+</body>
+</html>
